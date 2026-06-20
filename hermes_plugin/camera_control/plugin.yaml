@@ -1,0 +1,13 @@
+name: camera_control
+version: 0.1.0
+description: "Local camera control for Hermes: inspect cameras, capture photos, record video, move UVC pan/tilt/zoom controls smoothly, and ask agy to interpret captured media."
+author: Hermes Camera Control
+kind: standalone
+platforms:
+  - linux
+provides_tools:
+  - camera_status
+  - camera_capture_photo
+  - camera_record_video
+  - camera_move
+  - camera_interpret
